@@ -21,7 +21,7 @@ Superstore's sales are up 51% since 2023, but discounts above 20% are quietly ea
 | 7 | Regions | Bars + state losses | Central: 24% avg discount, 7.9% margin |
 | 8 | Summary | Storyboard cards | Three recommended actions |
 
-## Design choices (from the mini guide)
+## Design choices
 1. **Right chart for the data:** bars for category comparison, a line for margin trend, a sorted bar for ranking. No pie charts.
 2. **Limited colour:** grey for context, blue for the focus, red only for losses and problems.
 3. **Key takeaways highlighted** in the slide title and a "So what?" box.
@@ -40,25 +40,3 @@ Order dates in this file run to December 2026, so 2026 is treated as a full year
 
 ---
 
-## Interview questions
-
-**1. What is the importance of data visualization?**
-It turns tables of numbers into patterns people grasp in seconds: trends, outliers, comparisons. It speeds up decisions, helps non-technical audiences, and exposes problems that summary statistics hide (for example, the discount losses here).
-
-**2. When do you use a pie chart vs a bar chart?**
-Use a pie only for a few (2–4) parts of a whole that add to 100% and where rough proportions are enough. Use a bar chart for comparing categories, ranking, many categories or small differences, because length is easier to compare than angle. I chose bars throughout this report.
-
-**3. How do you make visualizations more engaging?**
-Lead with a headline that states the insight, use colour sparingly to guide the eye, annotate the key point, keep a clear narrative, and add interactivity (filters, drill-downs, tooltips) in dashboards.
-
-**4. What is data storytelling?**
-Combining data, visuals and narrative to move an audience from context, to insight, to action. The structure here is: growth, timing, weak spot, root cause, hot spot, then recommendations.
-
-**5. How do you avoid misleading visualizations?**
-Start bar charts at zero, keep axes and scales consistent, don't truncate or distort, avoid 3D and unnecessary dual axes, label units and sources, don't cherry-pick time ranges, and use colour with consistent meaning.
-
-**6. What are best practices in dashboard design?**
-Know the audience and the question; put the most important KPIs top-left; limit to a handful of focused visuals; use consistent colours, fonts and alignment; reduce clutter; give context (targets, comparisons); add filters sparingly; and make sure it loads fast and reads on the target screen.
-
-**7. What tools have you used for visualization?**
-Fill in with your own experience. For this task I used Python (pandas, matplotlib). Tableau and Power BI are the standard BI tools named in the brief.
