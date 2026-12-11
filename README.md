@@ -1,13 +1,13 @@
 # Task 2: Data Visualization and Storytelling (Superstore)
 
-**Deliverable:** [`Superstore_Visual_Report.pdf`](Superstore_Visual_Report.pdf), an 8-slide visual report. PNG exports of each slide are in `charts/`.
+**Deliverable:** [`Superstore_Visual_Report.pdf`](Superstore_Visual_Report.pdf), an 8-slide visual report.
 
 ## Story in one line
 Superstore's sales are up 51% since 2023, but discounts above 20% are quietly eating the profit, mostly in Furniture and the Central region.
 
 ## What I did
 - **Dataset:** Sample Superstore (`data/superstore.xls`): 10,194 order lines, 2023–2026, no missing values or duplicates.
-- **Tools:** Python (pandas + matplotlib) to build the report. Tableau/Power BI were not used; the same charts and layout can be rebuilt there from the same Orders sheet.
+- **Tools:** Power BI, Power Query, DAX, Microsoft Excel, Python 
 - **Approach:** each slide has an insight headline, one chart, short context text and a "So what?" takeaway, following the task's mini guide.
 
 | # | Slide | Chart | Key insight |
